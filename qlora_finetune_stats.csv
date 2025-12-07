@@ -1,0 +1,2 @@
+model,finetune,total_params,trainable_params,val_acc,train_time_sec,vram_MB
+bert-base-uncased,QLoRA,109483778,23875586,1.0,70.550048828125,2146.314453125
